@@ -79,6 +79,12 @@ header.fixed {
     font-size-adjust: 0.7;
 }
 
+@media screen and (max-width: 1200px) {
+    header.fixed {
+        font-size-adjust: 0.4;
+    }
+}
+
 header .headimage {
     position: fixed;
     z-index: 1;
